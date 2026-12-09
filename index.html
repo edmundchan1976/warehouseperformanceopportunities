@@ -31,6 +31,12 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--ink);margin:0;text
 .masthead{background:var(--navy);color:#fff;padding-block:14px;padding-inline:max(20px,calc((100% - 1180px)/2 + 20px))}
 .masthead .brand{font-family:var(--serif);font-size:19px;letter-spacing:.01em}
 .masthead .brand b{font-weight:600}
+.masthead{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.xbadge{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);background:#FFD24D;padding:4px 9px}
+.xnotice{background:#FFF6D6;border-bottom:1px solid #F0D27A;color:#4A3800;padding-block:10px;padding-inline:max(20px,calc((100% - 1180px)/2 + 20px));font-size:14px;line-height:1.5;display:flex;gap:10px;align-items:flex-start}
+.xnotice i{font-size:18px;line-height:1.2;color:#8A6A00;flex:none}
+.xnotice b{font-weight:700}
+.xnotice a{color:#4A3800;font-weight:700}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px;padding-block:0 72px}
 
 .hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:end;padding-block:56px 44px;border-bottom:1px solid var(--rule)}
@@ -254,11 +260,12 @@ footer{margin-top:44px;padding-top:14px;border-top:1px solid var(--rule);color:v
 </head>
 <body>
 
-<div class="masthead"><span class="brand"><b>Warehouse</b> Opportunity Finder</span></div>
+<div class="masthead"><span class="brand"><b>Warehouse</b> Opportunity Finder</span><span class="xbadge">Experimental</span></div>
+<div class="xnotice" role="note"><i class="ti ti-flask" aria-hidden="true"></i><span><b>This is an experimental website</b> for exploring warehouse performance improvement opportunities. Opportunities, effort and benefit ratings, and examples are indicative and still being developed. Use them as a starting point for discussion, not as advice for your operation.</span></div>
 <div class="wrap">
   <header class="hero">
     <div>
-      <div class="kicker">Warehouse performance</div>
+      <div class="kicker">Warehouse performance · Experimental</div>
       <h1>Where should your warehouse improve first?</h1>
       <p>Start from the process that holds your operation back. Then weigh each improvement by the effort it takes and the benefit it returns, from better processes and digital tools to automation and end-to-end supply chain visibility.</p>
     </div>
